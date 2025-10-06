@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOOAL ZONE - Football Hub</title>
+    <meta name="description" content="GOOAL ZONE brings you live football scores, breaking news, match schedules, and player updates. Stay in the game with us!">
+    <meta name="keywords" content="football, soccer, live scores, premier league, champions league, transfers, GOOAL ZONE">
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="goal_zone_logo.png" alt="GOOAL ZONE Logo" class="app-logo">
+                <h1>GOOAL ZONE</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">News</a></li>
+                    <li><a href="#">Streams</a></li>
+                    <li><a href="#">Teams</a></li>
+                    <li><a href="#">Leagues</a></li>
+                    <li><a href="#">Fantasy</a></li>
+                    <li><a href="#">Shop</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="#" class="btn-login">Log In</a>
+                <a href="#" class="btn-signup">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-banner">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="league-tag">Premier League Final</span>
+                    <h2>Kickoff in...</h2>
+                    <div id="countdown" class="countdown">
+                        <span class="countdown-item"><span id="days">00</span><small>Days</small></span>
+                        <span class="countdown-item"><span id="hours">00</span><small>Hours</small></span>
+                        <span class="countdown-item"><span id="minutes">00</span><small>Minutes</small></span>
+                        <span class="countdown-item"><span id="seconds">00</span><small>Seconds</small></span>
+                    </div>
+                </div>
+                <div class="hero-news">
+                    <div class="news-card">
+                        <img src="https://via.placeholder.com/300x180/222222/FFFFFF?text=Player+Celebration" 
+                             alt="Football player celebrating after scoring a goal" loading="lazy">
+                        <div class="news-text">
+                            <h3>Goal-Line Gossip: Mbappé's Stunner!</h3>
+                            <p>Read more <i class="fas fa-arrow-right"></i></p>
+                        </div>
+                    </div>
+                    <div class="news-card">
+                        <img src="https://via.placeholder.com/300x180/333333/FFFFFF?text=Messi+Transfer" 
+                             alt="Lionel Messi transfer rumor" loading="lazy">
+                        <div class="news-text">
+                            <h3>Transfer Saga: Messi to Stay?</h3>
+                            <p>Read more <i class="fas fa-arrow-right"></i></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-sections">
+            <div class="container grid-3">
+                <div class="section-block">
+                    <h2>Live Scores</h2>
+                    <div id="live-scores-list" class="match-schedule-list">
+                        <p class="loading-message">Loading live scores...</p>
+                    </div>
+                    <a href="#" class="btn-more">View All Live Matches <i class="fas fa-angle-right"></i></a>
+                </div>
+
+                <div class="section-block">
+                    <h2>Upcoming Matches</h2>
+                    <div id="upcoming-matches-list" class="match-schedule-list">
+                        <p class="loading-message">Loading upcoming matches...</p>
+                    </div>
+                    <a href="#" class="btn-more">Full Schedule <i class="fas fa-angle-right"></i></a>
+                </div>
+
+                <div class="section-block">
+                    <h2>Latest News</h2>
+                    <div class="news-list">
+                        <div class="news-item">
+                            <img src="https://via.placeholder.com/80x80/444444/FFFFFF?text=Match" alt="Match news" loading="lazy">
+                            <div>
+                                <h3>Manchester Derby Ends in Draw</h3>
+                                <p><small>2 hours ago</small></p>
+                            </div>
+                        </div>
+                        <div class="news-item">
+                            <img src="https://via.placeholder.com/80x80/555555/FFFFFF?text=Kit" alt="New kit news" loading="lazy">
+                            <div>
+                                <h3>New Season Kits Unveiled</h3>
+                                <p><small>Yesterday</small></p>
+                            </div>
+                        </div>
+                        <div class="news-item">
+                            <img src="https://via.placeholder.com/80x80/666666/FFFFFF?text=Ronaldo" alt="Ronaldo injury update" loading="lazy">
+                            <div>
+                                <h3>Injury Scare for Ronaldo</h3>
+                                <p><small>3 days ago</small></p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="btn-more">View All News <i class="fas fa-angle-right"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 GOOAL ZONE. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
